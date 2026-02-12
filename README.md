@@ -79,6 +79,7 @@ git clone https://github.com/HKUDS/nanobot.git
 cd nanobot
 pip install -e .
 ```
+Instead of `pip install -e .` you can do `uv tool install --editable .`
 
 **Install with [uv](https://github.com/astral-sh/uv)** (stable, fast)
 
